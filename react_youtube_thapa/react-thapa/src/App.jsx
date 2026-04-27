@@ -1,5 +1,14 @@
 import React, { Fragment } from "react";
-import PhotoCollection from "./components/PhotoCollection";
+// import PhotoCollection from "./components/PhotoCollection";
+// import { Profile } from "./components/Profile"
+//import "./components/netflix.css"
+// import { EventHandling } from "./components/EventHandling"
+// import { EventProps } from "./components/EventProps"
+// import { EventPropagation } from "./components/EventPropagation"
+import styles from "./components/Netflix.module.css"
+import { State } from "./components/hooks/State"
+// import { DriveState } from "./components/hooks/DriveState";
+import { DerivedState } from "./components/DerivedState";
 
 export const App = () => {
   return (
@@ -12,14 +21,27 @@ export const App = () => {
     //      <PhotoCollection></PhotoCollection>
     //      <PhotoCollection></PhotoCollection>
     // </React.Fragment>
-    <Fragment>
+    <div className="container">
+      {/* <Header></Header> */}
+      {/* <h1 className={styles['card-heading']}>Most Watched Netflix Series</h1>
+      <h2 className={"text-3xl font-bold underline cursor-pointer text-center"}>Series World</h2>
+      <PhotoCollection></PhotoCollection> */}
+      {/* <PhotoCollection></PhotoCollection>
       <PhotoCollection></PhotoCollection>
       <PhotoCollection></PhotoCollection>
       <PhotoCollection></PhotoCollection>
-      <PhotoCollection></PhotoCollection>
-      <PhotoCollection></PhotoCollection>
-      <PhotoCollection></PhotoCollection>
-    </Fragment>
+      <PhotoCollection></PhotoCollection> */}
+      {/* <Footer></Footer> */}
+      {/* <Profile></Profile> */}
+
+      {/* <EventHandling></EventHandling> */}
+      {/* <EventProps></EventProps> */}
+      {/* <EventPropagation></EventPropagation> */}
+      {/* <State></State>
+      <Sibling></Sibling> */}
+      {/* <DriveState></DriveState> */}
+      <DerivedState></DerivedState>
+    </div>
     // <>
     //   <PhotoCollection></PhotoCollection>
     //   <PhotoCollection></PhotoCollection>
@@ -30,3 +52,14 @@ export const App = () => {
     // </>
   );
 };
+
+// const Sibling = () => {
+//   console.log("sibling")
+//   return(
+//     <>
+//     <div className="main-div">
+//       <h1>Sibling Is Created</h1>    
+//     </div>
+//     </>
+//   )
+// }

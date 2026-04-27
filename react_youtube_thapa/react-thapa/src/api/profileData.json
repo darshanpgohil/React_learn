@@ -1,0 +1,16 @@
+[
+    {
+        "id" : "1",
+        "name" : "Drashan",
+        "age" : "20 Year olds",
+        "gender" : "Male",
+        "hobbie" : "Cricket"
+    },
+    {
+        "id" : "2",
+        "name" : "Jay",
+        "age" : "18 Year olds",
+        "gender" : "Male",
+        "hobbie" : "Free Fire"
+    }
+]

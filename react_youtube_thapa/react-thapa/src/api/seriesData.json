@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Game of Thrones",
+    "id": "game-of-thrones",
+    "img_url": "https://image.tmdb.org/t/p/w500/u3bZgnGQ9T01sWNhyveQz0wH0Hl.jpg",
+    "rating": "9.2",
+    "description": "Nine noble families fight for control over the lands of Westeros.",
+    "cast": ["Emilia Clarke", "Kit Harington"],
+    "genre": ["Fantasy", "Drama"],
+    "watch_url": "https://www.hbo.com/game-of-thrones"
+  },
+  {
+    "name": "Stranger Things",
+    "id": "stranger-things",
+    "img_url": "https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg",
+    "rating": "8.7",
+    "description": "A Group Struggles To Find Their Missing Friend.",
+    "cast": ["Winona Hye Yoon", "Aeyon Woo Seok"],
+    "genre": ["Drama", "Fantasy"],
+    "watch_url": "https://www.netflix.com/title/80057281"
+  },
+  {
+    "name": "Wednesday",
+    "id": "wednesday",
+    "img_url": "https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg",
+    "rating": "8.1",
+    "description": "Wednesday Addams navigates school and mystery at Nevermore Academy.",
+    "cast": ["Jenna Ortega", "Emma Myers"],
+    "genre": ["Comedy", "Fantasy"],
+    "watch_url": "https://www.netflix.com/title/81231974"
+  },
+  {
+    "name": "Money Heist",
+    "id": "money-heist",
+    "img_url": "https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg",
+    "rating": "8.2",
+    "description": "A mastermind leads a group to execute the biggest heist in history.",
+    "cast": ["Úrsula Corberó", "Álvaro Morte"],
+    "genre": ["Crime", "Drama"],
+    "watch_url": "https://www.netflix.com/title/80192098"
+  },
+  {
+    "name": "The Witcher",
+    "id": "the-witcher",
+    "img_url": "https://image.tmdb.org/t/p/w500/7vjaCdMw15FEbXyLQTVa04URsPm.jpg",
+    "rating": "8.0",
+    "description": "A monster hunter struggles to find his place in a brutal world.",
+    "cast": ["Henry Cavill", "Anya Chalotra"],
+    "genre": ["Fantasy", "Action"],
+    "watch_url": "https://www.netflix.com/title/80189685"
+  },
+  {
+    "name": "Bridgerton",
+    "id": "bridgerton",
+    "img_url": "https://image.tmdb.org/t/p/w500/luoKpgVwi1E5nQsi7W0UuKHu2Rq.jpg",
+    "rating": "7.4",
+    "description": "Romance and scandal unfold in Regency-era London.",
+    "cast": ["Phoebe Dynevor", "Regé-Jean Page"],
+    "genre": ["Romance", "Drama"],
+    "watch_url": "https://www.netflix.com/title/80232398"
+  },
+  {
+    "name": "Squid Game",
+    "id": "squid-game",
+    "img_url": "https://image.tmdb.org/t/p/w500/dDlEmu3EZ0Pgg93K2SVNLCjCSvE.jpg",
+    "rating": "8.0",
+    "description": "Contestants risk their lives playing deadly childhood games for money.",
+    "cast": ["Lee Jung-jae", "Park Hae-soo"],
+    "genre": ["Thriller", "Drama"],
+    "watch_url": "https://www.netflix.com/title/81040344"
+  }
+]
