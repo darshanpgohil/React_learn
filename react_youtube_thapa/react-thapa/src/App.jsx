@@ -8,7 +8,9 @@ import React, { Fragment } from "react";
 import styles from "./components/Netflix.module.css"
 import { State } from "./components/hooks/State"
 // import { DriveState } from "./components/hooks/DriveState";
-import { DerivedState } from "./components/DerivedState";
+// import { DerivedState } from "./components/DerivedState";
+// import { LiftingStateUp } from "./components/LiftingStateUp";
+import { ToggleSwitch } from "./Projects/ToggleSwitch";
 
 export const App = () => {
   return (
@@ -40,7 +42,9 @@ export const App = () => {
       {/* <State></State>
       <Sibling></Sibling> */}
       {/* <DriveState></DriveState> */}
-      <DerivedState></DerivedState>
+      {/* <DerivedState></DerivedState> */}
+      {/* <LiftingStateUp></LiftingStateUp> */}
+      <ToggleSwitch></ToggleSwitch>
     </div>
     // <>
     //   <PhotoCollection></PhotoCollection>
