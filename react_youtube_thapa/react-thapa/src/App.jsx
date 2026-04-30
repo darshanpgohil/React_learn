@@ -10,7 +10,8 @@ import { State } from "./components/hooks/State"
 // import { DriveState } from "./components/hooks/DriveState";
 // import { DerivedState } from "./components/DerivedState";
 // import { LiftingStateUp } from "./components/LiftingStateUp";
-import { ToggleSwitch } from "./Projects/ToggleSwitch";
+// import { ToggleSwitch } from "./Projects/ToggleSwitch";
+import { ToDo } from "./Projects/ToDoList/ToDo";
 
 export const App = () => {
   return (
@@ -44,7 +45,8 @@ export const App = () => {
       {/* <DriveState></DriveState> */}
       {/* <DerivedState></DerivedState> */}
       {/* <LiftingStateUp></LiftingStateUp> */}
-      <ToggleSwitch></ToggleSwitch>
+      {/* <ToggleSwitch></ToggleSwitch> */}
+      <ToDo></ToDo>
     </div>
     // <>
     //   <PhotoCollection></PhotoCollection>
