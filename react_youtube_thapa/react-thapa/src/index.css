@@ -22,13 +22,11 @@ h6{
   font-weight: 600;
 }
 
-h1{
+/* h1{
   font-size: 5.2rem;
-}
+} */
 
-p,
 li,
-a,
 label{
   font-size: 1.8rem;
   letter-spacing: 0.1rem;

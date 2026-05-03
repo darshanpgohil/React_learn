@@ -14,7 +14,9 @@ import { State } from "./components/hooks/State"
 // import { ToDo } from "./Projects/ToDoList/ToDo";
 // import { ShortCircite } from "./components/ShortCircite";
 // import { Counter } from "./components/hooks/useState";
-import { CounterChallange1 } from "./components/hooks/Challenges/CounterChallange1";
+// import { CounterChallange1 } from "./components/hooks/Challenges/CounterChallange1";
+// import { Controlled } from "./components/Controlled";
+import { Registation } from "./Projects/RegistationForm/Registation";
 
 export const App = () => {
   return (
@@ -52,7 +54,11 @@ export const App = () => {
       {/* <ToDo></ToDo> */}
       {/* <ShortCircite></ShortCircite> */}
       {/* <Counter></Counter> */}
-      <CounterChallange1></CounterChallange1>
+      {/* <CounterChallange1></CounterChallange1> */}
+      {/* <Controlled></Controlled> */}
+      <Registation>
+
+      </Registation>
     </>
     // <>
     //   <PhotoCollection></PhotoCollection>
