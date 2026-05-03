@@ -11,7 +11,10 @@ import { State } from "./components/hooks/State"
 // import { DerivedState } from "./components/DerivedState";
 // import { LiftingStateUp } from "./components/LiftingStateUp";
 // import { ToggleSwitch } from "./Projects/ToggleSwitch";
-import { ToDo } from "./Projects/ToDoList/ToDo";
+// import { ToDo } from "./Projects/ToDoList/ToDo";
+// import { ShortCircite } from "./components/ShortCircite";
+// import { Counter } from "./components/hooks/useState";
+import { CounterChallange1 } from "./components/hooks/Challenges/CounterChallange1";
 
 export const App = () => {
   return (
@@ -24,7 +27,7 @@ export const App = () => {
     //      <PhotoCollection></PhotoCollection>
     //      <PhotoCollection></PhotoCollection>
     // </React.Fragment>
-    <div className="container">
+    <>
       {/* <Header></Header> */}
       {/* <h1 className={styles['card-heading']}>Most Watched Netflix Series</h1>
       <h2 className={"text-3xl font-bold underline cursor-pointer text-center"}>Series World</h2>
@@ -46,8 +49,11 @@ export const App = () => {
       {/* <DerivedState></DerivedState> */}
       {/* <LiftingStateUp></LiftingStateUp> */}
       {/* <ToggleSwitch></ToggleSwitch> */}
-      <ToDo></ToDo>
-    </div>
+      {/* <ToDo></ToDo> */}
+      {/* <ShortCircite></ShortCircite> */}
+      {/* <Counter></Counter> */}
+      <CounterChallange1></CounterChallange1>
+    </>
     // <>
     //   <PhotoCollection></PhotoCollection>
     //   <PhotoCollection></PhotoCollection>

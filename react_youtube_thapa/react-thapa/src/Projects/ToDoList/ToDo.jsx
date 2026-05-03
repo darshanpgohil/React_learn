@@ -1,54 +1,44 @@
-import { FaAngleRight } from "react-icons/fa";
-import { MdDeleteForever } from "react-icons/md";
 import { useEffect, useState } from "react";
-import { FaCheck } from "react-icons/fa";
+import { TodoForm } from "./TodoForm";
+import { TodoLi } from "./TodoLi";
+import { TodoDate } from "./TodoDate";
+import { getLocalStorageData, setLocalStorageData } from "./TodoLocalStorage"
 
 export const ToDo = () => {
-  const [inputValue, setInputValue] = useState("");
-  const [task, setTask] = useState([]);
-  const [dateTime, setDateTime] = useState("");
+  
+  const [task, setTask] = useState(() => getLocalStorageData());
 
-  const handleInput = (value) => {
-    // console.log(value)
-    setInputValue(value);
-  };
+  const handleSubmitBtn = (inputValue) => {
+    // e.preventDefault();
+    const { id, content, checked } = inputValue
 
-  const handleSubmitBtn = (e) => {
-    e.preventDefault();
+    // if (!inputValue) return;
+    if (!content) return;
 
-    if (!inputValue) return;
+    // if (task.includes(inputValue)) return;
+    const findValue = task.find((curElem) => curElem.content === content)
 
-    if (task.includes(inputValue)) return;
+    if(findValue) return
 
-    setTask((prev) => [...prev, inputValue]);
+    // setTask((prev) => [...prev, inputValue]);
+    setTask((prev) => [...prev, { id:id, content:content, checked:checked }]);
 
     // console.log(task);
 
-    setInputValue("");
+    // setInputValue("");
   };
+
+  setLocalStorageData(task)
 
   // console.log("Mahadev");
 
-  useEffect(() => {
-    const interval = setInterval(() => {
-      const date = new Date();
-
-      const formattedDate = date.toLocaleDateString();
-
-      const formattedTime = date.toLocaleTimeString();
-
-      setDateTime(`${formattedDate} - ${formattedTime}`);
-    }, 1000);
-
-    return () => clearInterval(interval)
-  }, []);
 
   const handleDeleteTodo = (value) => {
     // console.log(task)
     // console.log(value)
 
     const updatedTask = task.filter((curElem) => {
-      return curElem !== value
+      return curElem.content !== value 
     })
 
     setTask(updatedTask)
@@ -56,6 +46,20 @@ export const ToDo = () => {
 
   const handleClearAll = () => {
     setTask([])
+  }
+
+  const handleCheckedTodo = (val) => {
+    const updateChecked = task.map((curEl) => {
+      if(curEl.content === val)
+      {
+        return { ...curEl, checked:!curEl.checked }
+      }
+      else{
+        return curEl
+      }
+  }) 
+
+    setTask(updateChecked)
   }
 
   return (
@@ -74,50 +78,17 @@ export const ToDo = () => {
                 </div>
             </div> */}
 
-      <section className="min-h-screen bg-gradient-to-br from-blue-100 to-indigo-200 flex items-center justify-center p-4">
+      <section className="min-h-screen bg-linear-to-br from-blue-100 to-indigo-200 flex items-center justify-center p-4">
         <div className="w-full max-w-md bg-white rounded-2xl shadow-xl p-6 space-y-6">
           <header>
             <h1 className="text-center">Todo List</h1>
-            <h2 className="text-center font-bold text-xl">{dateTime}</h2>
+            <TodoDate></TodoDate>
           </header>
-          <section className="flex justify-center items-center">
-            <form onSubmit={(e) => handleSubmitBtn(e)} className="flex gap-2">
-              <div>
-                <input
-                  type="text"
-                  autoComplete={"off"}
-                  value={inputValue}
-                  onChange={(e) => handleInput(e.target.value)}
-                  className="flex-1 px-4 py-2 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-400 text-2xl"
-                />
-              </div>
-              <div>
-                <button
-                  type="submit"
-                  className="bg-indigo-500 hover:bg-indigo-600 text-white px-4 py-3 rounded-xl transition text-nowrap text-xl cursor-pointer"
-                >
-                  Add Task
-                </button>
-              </div>
-            </form>
-          </section>
+          <TodoForm onHandleForm={handleSubmitBtn}></TodoForm>
           <section>
             <ul className="space-y-3">
-              {task.map((curElem, index) => (
-                <li
-                  key={index}
-                  className="flex items-center justify-between bg-gray-100 px-4 py-3 rounded-xl hover:shadow-md transition"
-                >
-                  <span className="text-gray-700">{curElem}</span>
-                  <div className="flex items-center gap-3">
-                    <button className="w-9 h-9 flex items-center justify-center bg-green-100 hover:bg-green-200 text-green-600 rounded-full transition cursor-pointer">
-                      <FaCheck></FaCheck>
-                    </button>
-                    <button className="w-9 h-9 flex items-center justify-center bg-red-100 hover:bg-red-200 text-red-600 rounded-full transition cursor-pointer" onClick={() => handleDeleteTodo(curElem)}>
-                      <MdDeleteForever></MdDeleteForever>
-                    </button>
-                  </div>
-                </li>
+              {task.map((curElem) => (
+                <TodoLi key={curElem.id} curElem={curElem.content} checked={curElem.checked} onHandleDeleteTodo={handleDeleteTodo} onHandleCheckedTodo={handleCheckedTodo}></TodoLi>
               ))}
             </ul>
           </section>
