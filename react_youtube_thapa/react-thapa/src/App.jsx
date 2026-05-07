@@ -16,7 +16,11 @@ import { State } from "./components/hooks/State"
 // import { Counter } from "./components/hooks/useState";
 // import { CounterChallange1 } from "./components/hooks/Challenges/CounterChallange1";
 // import { Controlled } from "./components/Controlled";
-import { Registation } from "./Projects/RegistationForm/Registation";
+// import { Registation } from "./Projects/RegistationForm/Registation";
+// import { Login } from "./Projects/LoginForm/Login";
+// import { Contact } from "./Projects/ContactForm/Contact"
+// import { ReactUseEffect } from "./components/hooks/useEffect";
+import { CleanUpFun } from "./components/hooks/useEffect/CleanUpFun";
 
 export const App = () => {
   return (
@@ -56,9 +60,13 @@ export const App = () => {
       {/* <Counter></Counter> */}
       {/* <CounterChallange1></CounterChallange1> */}
       {/* <Controlled></Controlled> */}
-      <Registation>
+      {/* <Registation>
 
-      </Registation>
+      </Registation> */}
+      {/* <Login></Login> */}
+      {/* <Contact></Contact> */}
+      {/* <ReactUseEffect></ReactUseEffect> */}
+      <CleanUpFun></CleanUpFun>
     </>
     // <>
     //   <PhotoCollection></PhotoCollection>
