@@ -20,7 +20,9 @@ import { State } from "./components/hooks/State"
 // import { Login } from "./Projects/LoginForm/Login";
 // import { Contact } from "./Projects/ContactForm/Contact"
 // import { ReactUseEffect } from "./components/hooks/useEffect";
-import { CleanUpFun } from "./components/hooks/useEffect/CleanUpFun";
+// import { CleanUpFun } from "./components/hooks/useEffect/CleanUpFun";
+// import { HowToNotFetchApi } from "./components/HowToNotFetchApi";
+import { PokemonCard } from "./Projects/PokemonCard";
 
 export const App = () => {
   return (
@@ -66,7 +68,9 @@ export const App = () => {
       {/* <Login></Login> */}
       {/* <Contact></Contact> */}
       {/* <ReactUseEffect></ReactUseEffect> */}
-      <CleanUpFun></CleanUpFun>
+      {/* <CleanUpFun></CleanUpFun> */}
+      {/* <HowToNotFetchApi></HowToNotFetchApi> */}
+      <PokemonCard></PokemonCard>
     </>
     // <>
     //   <PhotoCollection></PhotoCollection>
